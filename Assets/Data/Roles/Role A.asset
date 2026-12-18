@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fa0662506720a44aa77126a230105b2, type: 3}
+  m_Name: Role A
+  m_EditorClassIdentifier: Assembly-CSharp::Role
+  m_RoleName: "Gu\xE9risseuse"
+  m_Color: {r: 1, g: 0, b: 1, a: 1}
+  m_Image: {fileID: 9041386390254943411, guid: 3e576da61a3455445a3cd87c6a0c865e, type: 3}
+  m_Description: "Soigne ses alli\xE9s et les aide \xE0 survivre."
+  m_Features: Soin, soutien, protection

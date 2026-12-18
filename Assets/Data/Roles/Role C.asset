@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fa0662506720a44aa77126a230105b2, type: 3}
+  m_Name: Role C
+  m_EditorClassIdentifier: Assembly-CSharp::Role
+  m_RoleName: Filou
+  m_Color: {r: 1, g: 0.8217132, b: 0, a: 1}
+  m_Image: {fileID: -3515209696078433124, guid: a935b748b1acfb44f83f6b01b32d9c3f, type: 3}
+  m_Description: "Rus\xE9 et discret, il pr\xE9f\xE8re contourner les probl\xE8mes plut\xF4t que les affronter."
+  m_Features: "Discr\xE9tion, ruse, vol"
